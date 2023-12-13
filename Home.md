@@ -40,7 +40,7 @@ The Mindbody project is designed to enable trainers and trainees to register and
 ### Architecture Overview
 
 #### Microservices Architecture Diagram
-![Architecture Diagram](docs/images/MindBodyDiagram.svg)
+![Architecture Diagram](https://raw.githubusercontent.com/lenamargariann/MindBody/813be1c7bf03f6f00e79e7cd4594f94b6e208ef1/docs/images/MindBodyDiagram.svg)
 
 #### Description of Architecture
 The Mindbody project is structured using a microservices architecture, comprising several independent services that interact through well-defined APIs. Each service is designed to perform a specific function and operates autonomously, enhancing the system's scalability, maintainability, and resilience.
